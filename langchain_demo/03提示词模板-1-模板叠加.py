@@ -16,4 +16,5 @@ prompt = (  # 外层的模板
 
 chain = prompt | llm
 resp = chain.invoke({"topic": "相声", "language": "English"})
+print(type(resp))
 print(resp)
